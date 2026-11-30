@@ -886,7 +886,7 @@ height: 750px;
 }
 
 .sending-img {
-    margin-left: 130px;
+margin-left: 130px;
     
 }
 
@@ -895,27 +895,85 @@ width: 420px;
 height: 400px;
 }
 
-/* sending-items */
+/* sending-images */
 
 .sending-items {
-    margin-top: -450px;
-    margin-right: 330px;
+ margin-top: -450px;
+ margin-right: 330px;
     
 }
 .item-1 {
 padding: 15px;
-height: 90px;
-width: 90px;
+height: 98px;
+width: 98px;
 }
 
 .item-2 {
 padding: 15px;
-height: 90px;
-width: 90px;
+height: 98px;
+width: 98px;
 }
 
 .item-3 {
 padding: 15px;
-height: 90px;
-width: 90px;
+height: 98px;
+width: 98px;
 }
+
+/* texts */
+
+ .texts {
+margin-left: 670px;
+margin-top: -360px;
+ }
+
+
+ /* download-section */
+
+ .Master-img img {
+ width: 470px;
+height: 499px;
+margin-left: 10px;
+margin-top: 60px;
+ }
+
+ .Access-ways {
+ margin-top: -620px;
+ margin-left: 280px;
+ }
+
+ .Access-ways h1 {
+    font-size: 46px;
+    
+ }
+
+ .Access-options i {
+    margin-right: 700px;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
